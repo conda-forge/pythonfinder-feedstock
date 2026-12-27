@@ -1,6 +1,6 @@
 context:
   name: pythonfinder
-  version: "3.0.4"
+  version: "3.0.5"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pythonfinder-${{ version }}.tar.gz
-  sha256: 4dd1bb57744220aba94471fb17c680865eefdede160636c1a4792b6659d6793f
+  sha256: d3911bc4040d3d4d8be8c6e0a6a3bd4504cef3809b87294696bdb4b544c4fa24
 
 build:
   number: 0
